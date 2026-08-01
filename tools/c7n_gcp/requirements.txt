@@ -17,7 +17,7 @@ googleapis-common-protos==1.54.0; python_version >= "3.6" and python_full_versio
 grpc-google-iam-v1==0.12.3; python_version >= "3.6"
 grpcio-status==1.43.0; python_version >= "3.6"
 grpcio==1.43.0; python_version >= "3.6"
-httplib2==0.20.2; python_version >= "3.6" and python_full_version < "3.0.0" or python_full_version >= "3.4.0" and python_version >= "3.6"
+httplib2==0.32.0; python_version >= "3.6" and python_full_version < "3.0.0" or python_full_version >= "3.4.0" and python_version >= "3.6"
 idna==3.3; python_version >= "3.5" and python_full_version < "3.0.0" or python_full_version >= "3.6.0" and python_version >= "3.5"
 packaging==21.3; python_version >= "3.6"
 proto-plus==1.19.8; python_version >= "3.6"
